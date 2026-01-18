@@ -1,0 +1,272 @@
+@media (max-width: 767px) {
+    .center {
+        padding-left: calc(50% - 172px);
+        padding-right: calc(50% - 172px);
+    }
+
+    .header {
+        border: none;
+        padding-top: 32px;
+
+        &__input {
+            display: none;
+        }
+
+        &__img {
+            width: 99px;
+        }
+    }
+
+    .nav {
+        display: none;
+
+        &-mob {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            margin-top: 16px;
+
+            &__svg:hover path {
+                fill: #888888;
+            }
+
+            &__svg:hover rect {
+                fill: #888888;
+            }
+        }
+    }
+
+    .hero-page {
+        &__content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 29px;
+            padding-bottom: 352px;
+        }
+
+        &__title {
+            font-size: 48px;
+            line-height: 59px;
+            text-align: center;
+        }
+
+        &__text {
+            font-size: 16px;
+            line-height: 32px;
+            text-align: center;
+        }
+
+        &__link {
+            font-size: 14px;
+            line-height: 24px;
+        }
+    }
+
+    .for-box {
+        padding-top: 32px;
+
+        &__title {
+            font-size: 24px;
+            line-height: 29px;
+        }
+    }
+
+    .for {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+
+        &__item {
+            grid-column: 1 / -1;
+            height: 375px;
+            font-size: 28px;
+            line-height: 24px;
+
+            &_big {
+                height: 244px;
+            }
+        }
+    }
+
+    .product {
+        width: 342px;
+
+        &__image {
+            width: 343px;
+            height: 226px;
+        }
+
+        &__title {
+            font-size: 18px;
+        }
+
+        &__price {
+            font-size: 18px;
+        }
+    }
+
+    .special {
+        margin-top: 32px;
+        padding-top: 0px;
+        padding-bottom: 32px;
+
+        &__title {
+            font-size: 24px;
+        }
+    }
+
+    .catalog {
+        padding-bottom: 32px;
+
+        &__title {
+            font-size: 24px;
+            line-height: 29px;
+        }
+
+        &__content {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+
+        &__link {
+            margin-top: 35px;
+        }
+    }
+
+    .catalog-page {
+
+        &__content {
+            padding-top: 82px;
+            padding-bottom: 170px;
+        }
+
+        &__title {
+            font-size: 48px;
+            text-align: center;
+        }
+    }
+
+    .nav-select {
+        display: flex;
+        flex-direction: column;
+        margin-top: 32px;
+    }
+
+    .catalog-nav {
+        &__content {
+            font-size: 14px;
+        }
+    }
+
+    .option {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    %shared-styles {
+        font-size: 14px;
+        padding: 10px 55px 10px 20px;
+    }
+
+    .select {
+        width: 164px;
+    }
+
+    .select-2 {
+        width: 203px;
+    }
+
+    .filter-form {
+        top: 100px;
+        right: -83px;
+
+        &__div {
+            max-height: 830px;
+            min-width: 190px;
+        }
+    }
+
+    .heading-big {
+        font-size: 48px;
+        text-align: center;
+        padding-top: 82px;
+        padding-bottom: 170px;
+    }
+
+    .cart {
+        display: flex;
+        flex-direction: column;
+        margin-top: 90px;
+        gap: 48px;
+
+        &__name-box {
+            display: none;
+        }
+
+        &__item {
+            padding-top: 18px;
+            padding-bottom: 25px;
+        }
+
+        &__img {
+            display: none;
+        }
+
+        &__item-name {
+            font-size: 18px;
+        }
+
+        &__item-description {
+            font-size: 12px;
+        }
+
+        &__item-price {
+            font-size: 12px;
+        }
+
+        &__button {
+            display: flex;
+            gap: 14px;
+        }
+
+        &__button-clare {
+            font-size: 12px;
+            width: 165px;
+            margin-top: 7px;
+        }
+
+        &__button-black {
+            background-color: $color-black;
+            color: $color-white;
+        }
+
+        &__order {
+            display: flex;
+            justify-content: center;
+        }
+
+        &__form {
+            width: 343px;
+        }
+    }
+
+    .footer {
+        padding-bottom: 32px;
+
+        &__logo {
+            display: none;
+        }
+
+        &__content {
+            justify-content: center;
+            gap: 70px;
+        }
+
+        &__info {
+            display: flex;
+            gap: 100px;
+        }
+    }
+
+}

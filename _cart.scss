@@ -1,0 +1,232 @@
+.top-cart {
+    height: 400px;
+    background-image: url(./images/topcart.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.heading-big {
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 70px;
+    color: $color-white;
+    padding-top: 127px;
+}
+
+.cart {
+    display: flex;
+    justify-content: space-between;
+    gap: $gap;
+    margin-top: 64px;
+
+
+    &__content {
+        width: 100%;
+    }
+
+    &__name-box {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 14px;
+    }
+
+    &__item {
+        border-top: 0.5px solid #CACDD8;
+        padding-top: 25px;
+        padding-bottom: 32px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    &__left {
+        display: flex;
+        gap: $gap;
+    }
+
+    &__info {
+        width: 276px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    &__item-name {
+        font-size: 24px;
+        font-weight: 500;
+    }
+
+    &__item-description {
+        color: #888888;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    &__item-price {
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    &__link-box {
+        display: flex;
+        gap: 30px;
+    }
+
+    &__links {
+        color: $color-black;
+        font-size: 14px;
+        font-weight: 400;
+        text-decoration: underline;
+        transition: all 0.5s;
+
+        &:hover {
+            text-decoration: none;
+            color: #888888;
+        }
+    }
+
+    &__input-number {
+        border-radius: 6px;
+        background: #F7F6F6;
+        border: none;
+        width: 71px;
+        height: 51px;
+        text-align: center;
+        font-family: "Poppins";
+    }
+
+
+    &__input-number:hover {
+        outline: none;
+    }
+
+
+
+    &__button {
+        display: flex;
+        gap: 7px;
+    }
+
+    &__button-clare {
+        box-sizing: border-box;
+        border: 1px solid $color-black;
+        border-radius: 50px;
+        width: 200px;
+        height: 37px;
+        background: transparent;
+        font-size: 14px;
+        font-weight: 400;
+        margin-top: 18px;
+        transition: all 0.5s;
+
+        &:hover {
+            background-color: $color-black;
+            color: $color-white;
+            cursor: pointer;
+        }
+    }
+
+    &__form {
+        border-radius: 20px;
+        background: #F7F6F6;
+        height: 556px;
+        width: 376px;
+        grid-column: span 4;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 42px;
+        padding-bottom: 148px;
+    }
+
+    &__form-name {
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__form-info {
+        display: flex;
+        flex-direction: column;
+        gap: 44px;
+        margin-top: 35px;
+        margin-bottom: 68px;
+        padding-right: 64px;
+        padding-left: 27px;
+    }
+
+    &__form-input {
+        border: none;
+        border-bottom: 1px solid #CACDD8;
+        font-size: 14px;
+        font-weight: 400;
+        background-color: transparent;
+    }
+
+    &__form-input:hover {
+        outline: none;
+    }
+
+    &__form-input::placeholder {
+        color: $color-black;
+    }
+
+    &__form-price {
+        font-size: 24px;
+        font-weight: 500;
+    }
+
+    &__form-total {
+        font-size: 24px;
+        font-weight: 400;
+        margin-bottom: 18px;
+    }
+
+
+    &__form-button {
+        background: none;
+        box-sizing: border-box;
+        border: 1px solid $color-black;
+        border-radius: 20px;
+        font-weight: 400;
+        width: 290px;
+        height: 40px;
+        font-size: 16px;
+        line-height: 100%;
+        animation: button 3s infinite;
+        transition: all 0.7s;
+
+        &:hover {
+            background-color: $color-black;
+            color: $color-white;
+            cursor: pointer;
+        }
+
+        @keyframes button {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(0.9);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+    }
+}
+
+.special__link {
+    color: #000000;
+    text-decoration-line: underline;
+    margin-top: 32px;
+    margin-bottom: 65px;
+    display: block;
+
+    &:hover {
+        color: #888888;
+        text-decoration: none;
+    }
+}
